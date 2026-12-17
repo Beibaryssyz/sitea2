@@ -36,3 +36,10 @@
 1797528134|/index.php?id=gbook|https://sitea2.loc/
 1797528249|/index.php?id=gbook|https://sitea2.loc/
 1797528350|/index.php?id=gbook|https://sitea2.loc/index.php?id=gbook
+1797535676|/index.php?id=log|https://sitea2.loc/index.php?id=gbook
+1797535679|/index.php?id=contact|https://sitea2.loc/index.php?id=log
+1797535681|/index.php?id=info|https://sitea2.loc/index.php?id=contact
+1797535685|/index.php?id=info|https://sitea2.loc/index.php?id=contact
+1797535687|/index.php|https://sitea2.loc/index.php?id=info
+1797535689|/index.php?id=info|https://sitea2.loc/index.php
+1797535692|/index.php?id=gbook|https://sitea2.loc/index.php?id=info
